@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import AdUnit from '@/components/AdUnit';
 
 export const metadata: Metadata = {
   title: 'AIダンジョンの遊び方 | AIが紡ぐブラウザRPG',
@@ -110,8 +109,6 @@ export default function HowToPlayPage() {
             ))}
           </ul>
         </section>
-
-        <AdUnit />
 
         <div className="text-center pt-2">
           <Link

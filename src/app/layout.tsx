@@ -50,11 +50,6 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
           rel="stylesheet"
         />
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9336081041068058"
-          crossOrigin="anonymous"
-        />
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-M8Y6KYVDFS"></script>
         <script
           dangerouslySetInnerHTML={{

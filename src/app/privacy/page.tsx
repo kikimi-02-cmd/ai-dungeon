@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'プライバシーポリシー | AIダンジョン',
   description:
-    'AIダンジョンのプライバシーポリシー。広告（Google AdSense）、アクセス解析、Cookie、データの取り扱いについて説明します。',
+    'AIダンジョンのプライバシーポリシー。広告の有無、アクセス解析、Cookie、データの取り扱いについて説明します。',
 };
 
 export default function PrivacyPage() {
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
           },
           {
             h: '広告について',
-            p: '当サイトは第三者配信の広告サービス「Google AdSense」を利用しています。Googleなどの第三者配信事業者は、Cookieを使用して、ユーザーの過去のアクセス情報に基づいた広告を表示する場合があります。Cookieを無効にする設定およびGoogle広告に関する詳細は、Googleの「広告 - ポリシーと規約」ページをご確認ください。',
+            p: '当サイトは広告を掲載していません。広告配信を目的としたCookieも使用していません。',
           },
           {
             h: 'アクセス解析ツールについて',
@@ -43,7 +43,7 @@ export default function PrivacyPage() {
           },
           {
             h: 'Cookieについて',
-            p: 'Cookieとは、ウェブサイトがブラウザに保存する小さなデータです。当サイトでは広告配信およびアクセス解析のためにCookieが使用されることがあります。ユーザーはブラウザの設定からCookieを無効化できます。',
+            p: 'Cookieとは、ウェブサイトがブラウザに保存する小さなデータです。当サイトではアクセス解析のためにCookieが使用されることがあります。ユーザーはブラウザの設定からCookieを無効化できます。',
           },
           {
             h: '免責事項',
