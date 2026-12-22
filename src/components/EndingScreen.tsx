@@ -5,7 +5,6 @@ import { EndingType } from '@/lib/types';
 import { recordEnding, recordDailyClear, Achievement } from '@/lib/progress';
 import { trackEvent } from '@/lib/gtag';
 import CrossPromo from '@/components/CrossPromo';
-import AdUnit from '@/components/AdUnit';
 
 interface Stat {
   label: string;
@@ -177,7 +176,6 @@ export default function EndingScreen({
         </button>
       </div>
 
-      <AdUnit />
       <CrossPromo />
     </div>
   );
